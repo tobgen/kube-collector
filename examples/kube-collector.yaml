@@ -1,0 +1,17 @@
+refreshSeconds: 60
+namespaces: [kube-system, default, ingress-nginx, cert-manager]
+# noHelmSDK: true  # Uncomment to disable Helm SDK (uses label-based discovery only, no secrets RBAC needed)
+contexts:
+  - name: prod-us-east
+    label: "Production US"
+    group: production
+    namespaces: [kube-system, app, monitoring]
+  - name: prod-eu-west
+    label: "Production EU"
+    group: production
+  - name: staging
+    label: "Staging"
+    group: staging
+  - name: dev
+    label: "Development"
+    group: development

@@ -1,0 +1,58 @@
+# Build output
+bin/
+dist/
+kube-collector
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Go test/build artifacts
+*.test
+*.out
+*.prof
+cover.out
+coverage.html
+
+# Go workspace
+go.work
+go.work.sum
+
+# Dependency cache (vendored deps if used)
+vendor/
+
+# IDE / Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*.swn
+*~
+.project
+.classpath
+.settings/
+*.sublime-workspace
+*.sublime-project
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# GoReleaser
+dist/
+
+# Environment / secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Claude Code
+.claude/
+CLAUDE.md
